@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>stickfit: free, modest exercise animations</title>
+  <meta name="description" content="35 free exercise animations of one yellow stick figure. Calisthenics, gentle chair and band workouts for 50+, warm-ups. Recolour, resize, link or download as SVG, GIF or WebP.">
+  <link rel="canonical" href="https://hammaadworks.github.io/stickfit/">
+  <meta property="og:title" content="stickfit: free, modest exercise animations">
+  <meta property="og:description" content="35 looping exercise animations. Free to use with credit. Recolour and resize from the link.">
+  <meta property="og:image" content="https://hammaadworks.github.io/stickfit/assets/og.png">
+  <meta property="og:url" content="https://hammaadworks.github.io/stickfit/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0e0f12">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <header class="wrap">
+    <div class="topbar">
+      <a class="brand" href="./"><span><b>stick</b>fit</span></a>
+      <nav>
+        <a href="#moves">Moves</a>
+        <a href="#programs">Sessions</a>
+        <a href="#use">Use them</a>
+        <a class="gh" href="https://github.com/hammaadworks/stickfit">GitHub</a>
+      </nav>
+    </div>
+    <div class="hero">
+      <div>
+        <h1>Exercise demos that are <em>easy on the eyes.</em></h1>
+        <p>35 looping animations of one plain yellow stick figure. No bodies, no clothes, no text. Recolour it, resize it, link it or download it. Free for any use with credit.</p>
+        <div class="actions">
+          <a class="btn primary" href="#moves">Browse the moves</a>
+          <a class="btn" href="stickfit-animations.zip" download>Download all (6.0 MB)</a>
+          <a class="btn" href="https://github.com/hammaadworks/stickfit">Star on GitHub</a>
+        </div>
+      </div>
+      <figure class="stage">
+        <object id="hero" type="image/svg+xml" data="animations/svg/burpees.svg" aria-label="Burpees animation"></object>
+        <div class="swatches" role="group" aria-label="Try a colour">
+          <button class="swatch" style="--c:#ffd43b" data-c="ffd43b" aria-pressed="true" aria-label="Yellow"></button>
+          <button class="swatch" style="--c:#7ee0b5" data-c="7ee0b5" aria-pressed="false" aria-label="Mint"></button>
+          <button class="swatch" style="--c:#ff8f70" data-c="ff8f70" aria-pressed="false" aria-label="Coral"></button>
+          <button class="swatch" style="--c:#9db8ff" data-c="9db8ff" aria-pressed="false" aria-label="Sky"></button>
+          <button class="swatch" style="--c:#f5f2ea" data-c="f5f2ea" aria-pressed="false" aria-label="White"></button>
+        </div>
+        <figcaption>Any colour, straight from the link: <code>?color=7ee0b5</code></figcaption>
+      </figure>
+    </div>
+  </header>
+
+  <main>
+    <section class="moves wrap" id="moves" aria-labelledby="moves-h">
+      <h2 id="moves-h">The moves</h2>
+      <p class="lede">Pick one to see it large, change its colour, size and speed, then copy a link or download it.</p>
+      <div class="toolbar">
+        <input class="search" type="search" placeholder="Search moves" aria-label="Search moves" id="q">
+        <div class="chips" role="group" aria-label="Set">
+          <button class="chip" data-group="" aria-pressed="true">All</button>
+          <button class="chip" data-group="calisthenics" aria-pressed="false">Calisthenics</button>
+          <button class="chip" data-group="gentle" aria-pressed="false">Gentle 50+</button>
+          <button class="chip" data-group="mobility" aria-pressed="false">Warm-up</button>
+        </div>
+        <select class="chip" id="area" aria-label="Body area"><option value="">Any body area</option><option>Upper body</option><option>Lower body</option><option>Core</option><option>Full body</option><option>Mobility</option></select>
+        <select class="chip" id="equip" aria-label="Equipment"><option value="">Any equipment</option><option>Bodyweight</option><option>Band</option><option>Chair</option><option>Dumbbells</option><option>Kettlebell</option><option>Mudgar</option><option>Pull-up bar</option><option>Stairs</option></select>
+        <span class="count" id="count" aria-live="polite">35 moves</span>
+      </div>
+      <div class="grid" id="grid">
+        <a class="tile" href="#band-face-pull" data-id="band-face-pull">
+          <img src="animations/svg/band-face-pull.svg" alt="Band face pull animation" width="320" height="320" loading="lazy">
+          <div><strong>Band face pull</strong><span>Upper body · Band</span></div>
+        </a>
+        <a class="tile" href="#band-pull-apart" data-id="band-pull-apart">
+          <img src="animations/svg/band-pull-apart.svg" alt="Band pull-apart animation" width="320" height="320" loading="lazy">
+          <div><strong>Band pull-apart</strong><span>Upper body · Band</span></div>
+        </a>
+        <a class="tile" href="#band-punches" data-id="band-punches">
+          <img src="animations/svg/band-punches.svg" alt="Band punches animation" width="320" height="320" loading="lazy">
+          <div><strong>Band punches</strong><span>Upper body · Band</span></div>
+        </a>
+        <a class="tile" href="#bar-hang" data-id="bar-hang">
+          <img src="animations/svg/bar-hang.svg" alt="Bar hang animation" width="320" height="320" loading="lazy">
+          <div><strong>Bar hang</strong><span>Upper body · Pull-up bar</span></div>
+        </a>
+        <a class="tile" href="#curls" data-id="curls">
+          <img src="animations/svg/curls.svg" alt="Curls animation" width="320" height="320" loading="lazy">
+          <div><strong>Curls</strong><span>Upper body · Dumbbells</span></div>
+        </a>
+        <a class="tile" href="#dumbbell-press" data-id="dumbbell-press">
+          <img src="animations/svg/dumbbell-press.svg" alt="Dumbbell press animation" width="320" height="320" loading="lazy">
+          <div><strong>Dumbbell press</strong><span>Upper body · Dumbbells</span></div>
+        </a>
+        <a class="tile" href="#dumbbell-row" data-id="dumbbell-row">
+          <img src="animations/svg/dumbbell-row.svg" alt="Dumbbell row animation" width="320" height="320" loading="lazy">
+          <div><strong>Dumbbell row</strong><span>Upper body · Dumbbells</span></div>
+        </a>
+        <a class="tile" href="#pull-up" data-id="pull-up">
+          <img src="animations/svg/pull-up.svg" alt="Pull-up animation" width="320" height="320" loading="lazy">
+          <div><strong>Pull-up</strong><span>Upper body · Pull-up bar</span></div>
+        </a>
+        <a class="tile" href="#push-up" data-id="push-up">
+          <img src="animations/svg/push-up.svg" alt="Push-up animation" width="320" height="320" loading="lazy">
+          <div><strong>Push-up</strong><span>Upper body · Bodyweight</span></div>
+        </a>
+        <a class="tile" href="#seated-band-curl" data-id="seated-band-curl">
+          <img src="animations/svg/seated-band-curl.svg" alt="Seated band curl animation" width="320" height="320" loading="lazy">
+          <div><strong>Seated band curl</strong><span>Upper body · Band, Chair</span></div>
+        </a>
+        <a class="tile" href="#seated-band-pull-apart" data-id="seated-band-pull-apart">
+          <img src="animations/svg/seated-band-pull-apart.svg" alt="Seated band pull-apart animation" width="320" height="320" loading="lazy">
+          <div><strong>Seated band pull-apart</strong><span>Upper body · Band, Chair</span></div>
+        </a>
+        <a class="tile" href="#top-hold" data-id="top-hold">
+          <img src="animations/svg/top-hold.svg" alt="Top hold animation" width="320" height="320" loading="lazy">
+          <div><strong>Top hold</strong><span>Upper body · Pull-up bar</span></div>
+        </a>
+        <a class="tile" href="#band-side-leg-raise" data-id="band-side-leg-raise">
+          <img src="animations/svg/band-side-leg-raise.svg" alt="Band side leg raise (chair) animation" width="320" height="320" loading="lazy">
+          <div><strong>Band side leg raise (chair)</strong><span>Lower body · Band, Chair</span></div>
+        </a>
+        <a class="tile" href="#glute-bridge" data-id="glute-bridge">
+          <img src="animations/svg/glute-bridge.svg" alt="Glute bridge animation" width="320" height="320" loading="lazy">
+          <div><strong>Glute bridge</strong><span>Lower body · Bodyweight</span></div>
+        </a>
+        <a class="tile" href="#goblet-squat" data-id="goblet-squat">
+          <img src="animations/svg/goblet-squat.svg" alt="Goblet squat animation" width="320" height="320" loading="lazy">
+          <div><strong>Goblet squat</strong><span>Lower body · Dumbbells</span></div>
+        </a>
+        <a class="tile" href="#one-leg-balance" data-id="one-leg-balance">
+          <img src="animations/svg/one-leg-balance.svg" alt="One-leg balance (chair) animation" width="320" height="320" loading="lazy">
+          <div><strong>One-leg balance (chair)</strong><span>Lower body · Chair</span></div>
+        </a>
+        <a class="tile" href="#seated-band-ankle-press" data-id="seated-band-ankle-press">
+          <img src="animations/svg/seated-band-ankle-press.svg" alt="Seated band ankle press animation" width="320" height="320" loading="lazy">
+          <div><strong>Seated band ankle press</strong><span>Lower body · Band, Chair</span></div>
+        </a>
+        <a class="tile" href="#seated-band-hamstring-curl" data-id="seated-band-hamstring-curl">
+          <img src="animations/svg/seated-band-hamstring-curl.svg" alt="Seated band hamstring curl animation" width="320" height="320" loading="lazy">
+          <div><strong>Seated band hamstring curl</strong><span>Lower body · Band, Chair</span></div>
+        </a>
+        <a class="tile" href="#seated-band-leg-press" data-id="seated-band-leg-press">
+          <img src="animations/svg/seated-band-leg-press.svg" alt="Seated band leg press animation" width="320" height="320" loading="lazy">
+          <div><strong>Seated band leg press</strong><span>Lower body · Band, Chair</span></div>
+        </a>
+        <a class="tile" href="#sit-to-stand-band" data-id="sit-to-stand-band">
+          <img src="animations/svg/sit-to-stand-band.svg" alt="Sit-to-stand with band animation" width="320" height="320" loading="lazy">
+          <div><strong>Sit-to-stand with band</strong><span>Lower body · Band, Chair</span></div>
+        </a>
+        <a class="tile" href="#stairs-with-rail" data-id="stairs-with-rail">
+          <img src="animations/svg/stairs-with-rail.svg" alt="Stairs with a rail animation" width="320" height="320" loading="lazy">
+          <div><strong>Stairs with a rail</strong><span>Lower body · Stairs</span></div>
+        </a>
+        <a class="tile" href="#fist-plank" data-id="fist-plank">
+          <img src="animations/svg/fist-plank.svg" alt="Fist plank animation" width="320" height="320" loading="lazy">
+          <div><strong>Fist plank</strong><span>Core · Bodyweight</span></div>
+        </a>
+        <a class="tile" href="#hollow-hold" data-id="hollow-hold">
+          <img src="animations/svg/hollow-hold.svg" alt="Hollow hold animation" width="320" height="320" loading="lazy">
+          <div><strong>Hollow hold</strong><span>Core · Bodyweight</span></div>
+        </a>
+        <a class="tile" href="#leg-raises" data-id="leg-raises">
+          <img src="animations/svg/leg-raises.svg" alt="Leg raises animation" width="320" height="320" loading="lazy">
+          <div><strong>Leg raises</strong><span>Core · Bodyweight</span></div>
+        </a>
+        <a class="tile" href="#mountain-climbers" data-id="mountain-climbers">
+          <img src="animations/svg/mountain-climbers.svg" alt="Mountain climbers animation" width="320" height="320" loading="lazy">
+          <div><strong>Mountain climbers</strong><span>Core · Bodyweight</span></div>
+        </a>
+        <a class="tile" href="#seated-knee-lifts" data-id="seated-knee-lifts">
+          <img src="animations/svg/seated-knee-lifts.svg" alt="Seated knee lifts animation" width="320" height="320" loading="lazy">
+          <div><strong>Seated knee lifts</strong><span>Core · Chair</span></div>
+        </a>
+        <a class="tile" href="#shoulder-taps" data-id="shoulder-taps">
+          <img src="animations/svg/shoulder-taps.svg" alt="Shoulder taps animation" width="320" height="320" loading="lazy">
+          <div><strong>Shoulder taps</strong><span>Core · Bodyweight</span></div>
+        </a>
+        <a class="tile" href="#burpees" data-id="burpees">
+          <img src="animations/svg/burpees.svg" alt="Burpees animation" width="320" height="320" loading="lazy">
+          <div><strong>Burpees</strong><span>Full body · Bodyweight</span></div>
+        </a>
+        <a class="tile" href="#kettlebell-swing" data-id="kettlebell-swing">
+          <img src="animations/svg/kettlebell-swing.svg" alt="Kettlebell swing animation" width="320" height="320" loading="lazy">
+          <div><strong>Kettlebell swing</strong><span>Full body · Kettlebell</span></div>
+        </a>
+        <a class="tile" href="#mudgar-swing" data-id="mudgar-swing">
+          <img src="animations/svg/mudgar-swing.svg" alt="Mudgar swing animation" width="320" height="320" loading="lazy">
+          <div><strong>Mudgar swing</strong><span>Full body · Mudgar</span></div>
+        </a>
+        <a class="tile" href="#ankle-circles" data-id="ankle-circles">
+          <img src="animations/svg/ankle-circles.svg" alt="Ankle circles animation" width="320" height="320" loading="lazy">
+          <div><strong>Ankle circles</strong><span>Mobility · Chair</span></div>
+        </a>
+        <a class="tile" href="#arm-circles" data-id="arm-circles">
+          <img src="animations/svg/arm-circles.svg" alt="Arm circles animation" width="320" height="320" loading="lazy">
+          <div><strong>Arm circles</strong><span>Mobility · Bodyweight</span></div>
+        </a>
+        <a class="tile" href="#chair-twist" data-id="chair-twist">
+          <img src="animations/svg/chair-twist.svg" alt="Chair twist animation" width="320" height="320" loading="lazy">
+          <div><strong>Chair twist</strong><span>Mobility · Chair</span></div>
+        </a>
+        <a class="tile" href="#march-in-place" data-id="march-in-place">
+          <img src="animations/svg/march-in-place.svg" alt="March in place animation" width="320" height="320" loading="lazy">
+          <div><strong>March in place</strong><span>Mobility · Bodyweight</span></div>
+        </a>
+        <a class="tile" href="#seated-hamstring-stretch" data-id="seated-hamstring-stretch">
+          <img src="animations/svg/seated-hamstring-stretch.svg" alt="Seated hamstring stretch animation" width="320" height="320" loading="lazy">
+          <div><strong>Seated hamstring stretch</strong><span>Mobility · Chair</span></div>
+        </a>
+      </div>
+      <p class="empty" id="empty" hidden>No move matches. <a href="https://github.com/hammaadworks/stickfit/issues/new?title=Move%20request:%20">Ask for it</a>.</p>
+    </section>
+
+    <section class="programs" id="programs" aria-labelledby="programs-h">
+      <div class="wrap">
+        <h2 id="programs-h">Ready-made sessions</h2>
+        <p class="lede">The moves in a sensible order, from warm-up to finish.</p>
+        <div class="program-cols">
+          <div class="program">
+            <h3>Calisthenics session</h3>
+            <p>Warm up, pull, push, legs, core, then a finisher.</p>
+            <ol>
+              <li><a href="#march-in-place"><img src="animations/svg/march-in-place.svg" alt="" width="48" height="48" loading="lazy"><span>March in place</span></a></li>
+              <li><a href="#arm-circles"><img src="animations/svg/arm-circles.svg" alt="" width="48" height="48" loading="lazy"><span>Arm circles</span></a></li>
+              <li><a href="#band-pull-apart"><img src="animations/svg/band-pull-apart.svg" alt="" width="48" height="48" loading="lazy"><span>Band pull-apart</span></a></li>
+              <li><a href="#band-face-pull"><img src="animations/svg/band-face-pull.svg" alt="" width="48" height="48" loading="lazy"><span>Band face pull</span></a></li>
+              <li><a href="#bar-hang"><img src="animations/svg/bar-hang.svg" alt="" width="48" height="48" loading="lazy"><span>Bar hang</span></a></li>
+              <li><a href="#pull-up"><img src="animations/svg/pull-up.svg" alt="" width="48" height="48" loading="lazy"><span>Pull-up</span></a></li>
+              <li><a href="#top-hold"><img src="animations/svg/top-hold.svg" alt="" width="48" height="48" loading="lazy"><span>Top hold</span></a></li>
+              <li><a href="#dumbbell-row"><img src="animations/svg/dumbbell-row.svg" alt="" width="48" height="48" loading="lazy"><span>Dumbbell row</span></a></li>
+              <li><a href="#push-up"><img src="animations/svg/push-up.svg" alt="" width="48" height="48" loading="lazy"><span>Push-up</span></a></li>
+              <li><a href="#dumbbell-press"><img src="animations/svg/dumbbell-press.svg" alt="" width="48" height="48" loading="lazy"><span>Dumbbell press</span></a></li>
+              <li><a href="#curls"><img src="animations/svg/curls.svg" alt="" width="48" height="48" loading="lazy"><span>Curls</span></a></li>
+              <li><a href="#goblet-squat"><img src="animations/svg/goblet-squat.svg" alt="" width="48" height="48" loading="lazy"><span>Goblet squat</span></a></li>
+              <li><a href="#glute-bridge"><img src="animations/svg/glute-bridge.svg" alt="" width="48" height="48" loading="lazy"><span>Glute bridge</span></a></li>
+              <li><a href="#kettlebell-swing"><img src="animations/svg/kettlebell-swing.svg" alt="" width="48" height="48" loading="lazy"><span>Kettlebell swing</span></a></li>
+              <li><a href="#mudgar-swing"><img src="animations/svg/mudgar-swing.svg" alt="" width="48" height="48" loading="lazy"><span>Mudgar swing</span></a></li>
+              <li><a href="#fist-plank"><img src="animations/svg/fist-plank.svg" alt="" width="48" height="48" loading="lazy"><span>Fist plank</span></a></li>
+              <li><a href="#hollow-hold"><img src="animations/svg/hollow-hold.svg" alt="" width="48" height="48" loading="lazy"><span>Hollow hold</span></a></li>
+              <li><a href="#leg-raises"><img src="animations/svg/leg-raises.svg" alt="" width="48" height="48" loading="lazy"><span>Leg raises</span></a></li>
+              <li><a href="#shoulder-taps"><img src="animations/svg/shoulder-taps.svg" alt="" width="48" height="48" loading="lazy"><span>Shoulder taps</span></a></li>
+              <li><a href="#mountain-climbers"><img src="animations/svg/mountain-climbers.svg" alt="" width="48" height="48" loading="lazy"><span>Mountain climbers</span></a></li>
+              <li><a href="#band-punches"><img src="animations/svg/band-punches.svg" alt="" width="48" height="48" loading="lazy"><span>Band punches</span></a></li>
+              <li><a href="#burpees"><img src="animations/svg/burpees.svg" alt="" width="48" height="48" loading="lazy"><span>Burpees</span></a></li>
+            </ol>
+          </div>
+          <div class="program">
+            <h3>Gentle strength, 50+</h3>
+            <p>Chair and band. Warm up, legs, upper body, balance, stretch.</p>
+            <ol>
+              <li><a href="#march-in-place"><img src="animations/svg/march-in-place.svg" alt="" width="48" height="48" loading="lazy"><span>March in place</span></a></li>
+              <li><a href="#arm-circles"><img src="animations/svg/arm-circles.svg" alt="" width="48" height="48" loading="lazy"><span>Arm circles</span></a></li>
+              <li><a href="#ankle-circles"><img src="animations/svg/ankle-circles.svg" alt="" width="48" height="48" loading="lazy"><span>Ankle circles</span></a></li>
+              <li><a href="#sit-to-stand-band"><img src="animations/svg/sit-to-stand-band.svg" alt="" width="48" height="48" loading="lazy"><span>Sit-to-stand with band</span></a></li>
+              <li><a href="#band-side-leg-raise"><img src="animations/svg/band-side-leg-raise.svg" alt="" width="48" height="48" loading="lazy"><span>Band side leg raise (chair)</span></a></li>
+              <li><a href="#seated-band-leg-press"><img src="animations/svg/seated-band-leg-press.svg" alt="" width="48" height="48" loading="lazy"><span>Seated band leg press</span></a></li>
+              <li><a href="#seated-band-hamstring-curl"><img src="animations/svg/seated-band-hamstring-curl.svg" alt="" width="48" height="48" loading="lazy"><span>Seated band hamstring curl</span></a></li>
+              <li><a href="#seated-band-ankle-press"><img src="animations/svg/seated-band-ankle-press.svg" alt="" width="48" height="48" loading="lazy"><span>Seated band ankle press</span></a></li>
+              <li><a href="#seated-knee-lifts"><img src="animations/svg/seated-knee-lifts.svg" alt="" width="48" height="48" loading="lazy"><span>Seated knee lifts</span></a></li>
+              <li><a href="#seated-band-pull-apart"><img src="animations/svg/seated-band-pull-apart.svg" alt="" width="48" height="48" loading="lazy"><span>Seated band pull-apart</span></a></li>
+              <li><a href="#seated-band-curl"><img src="animations/svg/seated-band-curl.svg" alt="" width="48" height="48" loading="lazy"><span>Seated band curl</span></a></li>
+              <li><a href="#one-leg-balance"><img src="animations/svg/one-leg-balance.svg" alt="" width="48" height="48" loading="lazy"><span>One-leg balance (chair)</span></a></li>
+              <li><a href="#stairs-with-rail"><img src="animations/svg/stairs-with-rail.svg" alt="" width="48" height="48" loading="lazy"><span>Stairs with a rail</span></a></li>
+              <li><a href="#chair-twist"><img src="animations/svg/chair-twist.svg" alt="" width="48" height="48" loading="lazy"><span>Chair twist</span></a></li>
+              <li><a href="#seated-hamstring-stretch"><img src="animations/svg/seated-hamstring-stretch.svg" alt="" width="48" height="48" loading="lazy"><span>Seated hamstring stretch</span></a></li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="use" id="use" aria-labelledby="use-h">
+      <div class="wrap">
+        <h2 id="use-h">Use them anywhere</h2>
+        <p class="lede">Apps, websites, notes, slides, printed class sheets. Free for personal and commercial use under CC BY 4.0: just credit stickfit.</p>
+        <div class="use-cols">
+          <div>
+            <h3>Drop in an image</h3>
+            <p>The SVG plays inside a plain image tag and stays sharp at any size.</p>
+            <pre>&lt;img src="https://hammaadworks.github.io/stickfit/animations/svg/push-up.svg"
+     alt="Push-up" width="200"&gt;</pre>
+          </div>
+          <div>
+            <h3>Change it from the link</h3>
+            <p>Open the SVG or the player with these options, or embed the player in an iframe.</p>
+            <table class="params">
+              <tr><td>color</td><td>figure colour, e.g. <code>ff6b6b</code></td></tr>
+              <tr><td>prop</td><td>band, chair and weights colour</td></tr>
+              <tr><td>bg</td><td><code>transparent</code>, <code>light</code> or a colour</td></tr>
+              <tr><td>size</td><td>width in pixels</td></tr>
+              <tr><td>speed</td><td><code>0.5</code> to <code>2</code></td></tr>
+              <tr><td>glow</td><td><code>0</code> turns off the focus glow</td></tr>
+            </table>
+          </div>
+          <div>
+            <h3>Give credit</h3>
+            <p>One line is enough, wherever you use them:</p>
+            <pre id="credit">Animations: stickfit by Hammaad
+https://hammaadworks.github.io/stickfit (CC BY 4.0)</pre>
+            <p style="margin-top:12px">Building an app? Every move, its tags and files are in <a href="exercises.json">exercises.json</a>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>Made by <a href="https://github.com/hammaadworks">Hammaad</a>. Code MIT, animations CC BY 4.0.</p>
+      <p><a href="https://github.com/hammaadworks/stickfit/issues/new?title=Move%20request:%20">Request a move</a> · <a href="mailto:hammaad.py@gmail.com?subject=Custom%20stickfit%20animations">Custom animations for your app or class</a></p>
+    </div>
+  </footer>
+
+  <dialog id="detail" aria-labelledby="d-name">
+    <button class="close" id="d-close" aria-label="Close"><svg viewBox="0 0 16 16"><path d="M3 3l10 10M13 3L3 13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+    <div class="detail">
+      <div class="preview" id="d-preview"><object id="d-obj" type="image/svg+xml" aria-label=""></object></div>
+      <div class="panel">
+        <div>
+          <h2 id="d-name"></h2>
+          <p class="cue" id="d-cue"></p>
+        </div>
+        <div class="tags" id="d-tags"></div>
+        <fieldset>
+          <legend>Customise</legend>
+          <label for="c-color">Figure</label><div class="row"><input type="color" id="c-color" value="#ffd43b"><span id="c-color-v">#ffd43b</span></div>
+          <label for="c-prop">Props</label><div class="row"><input type="color" id="c-prop" value="#8ec5ff"><span id="c-prop-v">#8ec5ff</span></div>
+          <span>Background</span><div class="seg" id="c-bg" role="group" aria-label="Background">
+            <button data-bg="" aria-pressed="true">Dark</button><button data-bg="light" aria-pressed="false">Light</button><button data-bg="transparent" aria-pressed="false">None</button>
+          </div>
+          <label for="c-size">Size</label><div class="row"><input type="range" id="c-size" min="120" max="640" step="20" value="320"><span id="c-size-v">320 px</span></div>
+          <label for="c-speed">Speed</label><div class="row"><input type="range" id="c-speed" min="0.5" max="2" step="0.25" value="1"><span id="c-speed-v">1×</span></div>
+          <label for="c-glow">Focus glow</label><div class="row"><input type="checkbox" id="c-glow" checked></div>
+        </fieldset>
+        <div class="downloads">
+          <button class="btn primary" id="a-svg">Download SVG</button>
+          <a class="btn" id="a-gif" download>GIF</a>
+          <a class="btn" id="a-webp" download>WebP</a>
+          <button class="btn" id="a-link">Copy link</button>
+          <button class="btn" id="a-embed">Copy embed</button>
+        </div>
+        <p class="note">The SVG and links keep your colours. GIF and WebP come in the default colours.</p>
+      </div>
+    </div>
+  </dialog>
+  <div class="toast" id="toast" role="status"></div>
+
+  <script type="application/json" id="data">{"moves":[{"id":"band-pull-apart","name":"Band pull-apart","group":"calisthenics","groupName":"Calisthenics","area":"Upper body","equipment":["Band"],"cue":"Arms straight at shoulder height, squeeze shoulder blades, return slowly.","files":{"svg":"animations/svg/band-pull-apart.svg","gif":"animations/gif/band-pull-apart.gif","webp":"animations/webp/band-pull-apart.webp"}},{"id":"band-face-pull","name":"Band face pull","group":"calisthenics","groupName":"Calisthenics","area":"Upper body","equipment":["Band"],"cue":"Pull the band toward the face, elbows high and wide, hands beside the ears.","files":{"svg":"animations/svg/band-face-pull.svg","gif":"animations/gif/band-face-pull.gif","webp":"animations/webp/band-face-pull.webp"}},{"id":"kettlebell-swing","name":"Kettlebell swing","group":"calisthenics","groupName":"Calisthenics","area":"Full body","equipment":["Kettlebell"],"cue":"Hinge at the hips with a flat back, snap the hips forward, arms just guide the bell.","files":{"svg":"animations/svg/kettlebell-swing.svg","gif":"animations/gif/kettlebell-swing.gif","webp":"animations/webp/kettlebell-swing.webp"}},{"id":"mudgar-swing","name":"Mudgar swing","group":"calisthenics","groupName":"Calisthenics","area":"Full body","equipment":["Mudgar"],"cue":"Club up in front, let it drop behind the back over the shoulder, pull it back up.","files":{"svg":"animations/svg/mudgar-swing.svg","gif":"animations/gif/mudgar-swing.gif","webp":"animations/webp/mudgar-swing.webp"}},{"id":"pull-up","name":"Pull-up","group":"calisthenics","groupName":"Calisthenics","area":"Upper body","equipment":["Pull-up bar"],"cue":"From a straight hang, pull the chest toward the bar until the chin clears it; lower with control.","files":{"svg":"animations/svg/pull-up.svg","gif":"animations/gif/pull-up.gif","webp":"animations/webp/pull-up.webp"}},{"id":"bar-hang","name":"Bar hang","group":"calisthenics","groupName":"Calisthenics","area":"Upper body","equipment":["Pull-up bar"],"cue":"Hang with straight arms, shoulders gently pulled down, body still.","files":{"svg":"animations/svg/bar-hang.svg","gif":"animations/gif/bar-hang.gif","webp":"animations/webp/bar-hang.webp"}},{"id":"top-hold","name":"Top hold","group":"calisthenics","groupName":"Calisthenics","area":"Upper body","equipment":["Pull-up bar"],"cue":"Hold the top of the pull-up, chin over the bar, elbows down.","files":{"svg":"animations/svg/top-hold.svg","gif":"animations/gif/top-hold.gif","webp":"animations/webp/top-hold.webp"}},{"id":"dumbbell-press","name":"Dumbbell press","group":"calisthenics","groupName":"Calisthenics","area":"Upper body","equipment":["Dumbbells"],"cue":"From the shoulders, press both dumbbells straight overhead; lower to the ears.","files":{"svg":"animations/svg/dumbbell-press.svg","gif":"animations/gif/dumbbell-press.gif","webp":"animations/webp/dumbbell-press.webp"}},{"id":"dumbbell-row","name":"Dumbbell row","group":"calisthenics","groupName":"Calisthenics","area":"Upper body","equipment":["Dumbbells"],"cue":"Hinge with a flat back, pull the dumbbells to the hips, elbows close to the body.","files":{"svg":"animations/svg/dumbbell-row.svg","gif":"animations/gif/dumbbell-row.gif","webp":"animations/webp/dumbbell-row.webp"}},{"id":"curls","name":"Curls","group":"calisthenics","groupName":"Calisthenics","area":"Upper body","equipment":["Dumbbells"],"cue":"Elbows pinned at the sides, curl up, lower slowly. No swinging.","files":{"svg":"animations/svg/curls.svg","gif":"animations/gif/curls.gif","webp":"animations/webp/curls.webp"}},{"id":"goblet-squat","name":"Goblet squat","group":"calisthenics","groupName":"Calisthenics","area":"Lower body","equipment":["Dumbbells"],"cue":"Weight at the chest, sit down between the heels, chest up, heels down.","files":{"svg":"animations/svg/goblet-squat.svg","gif":"animations/gif/goblet-squat.gif","webp":"animations/webp/goblet-squat.webp"}},{"id":"glute-bridge","name":"Glute bridge","group":"calisthenics","groupName":"Calisthenics","area":"Lower body","equipment":["Bodyweight"],"cue":"Feet flat, push through the heels, lift the hips until shoulders, hips and knees line up.","files":{"svg":"animations/svg/glute-bridge.svg","gif":"animations/gif/glute-bridge.gif","webp":"animations/webp/glute-bridge.webp"}},{"id":"push-up","name":"Push-up","group":"calisthenics","groupName":"Calisthenics","area":"Upper body","equipment":["Bodyweight"],"cue":"Body in one straight line, lower the chest between the hands, elbows angled back.","files":{"svg":"animations/svg/push-up.svg","gif":"animations/gif/push-up.gif","webp":"animations/webp/push-up.webp"}},{"id":"shoulder-taps","name":"Shoulder taps","group":"calisthenics","groupName":"Calisthenics","area":"Core","equipment":["Bodyweight"],"cue":"In a high plank, tap the opposite shoulder; keep the hips still.","files":{"svg":"animations/svg/shoulder-taps.svg","gif":"animations/gif/shoulder-taps.gif","webp":"animations/webp/shoulder-taps.webp"}},{"id":"mountain-climbers","name":"Mountain climbers","group":"calisthenics","groupName":"Calisthenics","area":"Core","equipment":["Bodyweight"],"cue":"High plank, drive one knee to the chest, switch; hips stay level.","files":{"svg":"animations/svg/mountain-climbers.svg","gif":"animations/gif/mountain-climbers.gif","webp":"animations/webp/mountain-climbers.webp"}},{"id":"leg-raises","name":"Leg raises","group":"calisthenics","groupName":"Calisthenics","area":"Core","equipment":["Bodyweight"],"cue":"Lower back pressed down, raise straight legs to vertical, lower without touching the floor.","files":{"svg":"animations/svg/leg-raises.svg","gif":"animations/gif/leg-raises.gif","webp":"animations/webp/leg-raises.webp"}},{"id":"fist-plank","name":"Fist plank","group":"calisthenics","groupName":"Calisthenics","area":"Core","equipment":["Bodyweight"],"cue":"Forearms down with fists, elbows under shoulders, body straight from head to heels.","files":{"svg":"animations/svg/fist-plank.svg","gif":"animations/gif/fist-plank.gif","webp":"animations/webp/fist-plank.webp"}},{"id":"hollow-hold","name":"Hollow hold","group":"calisthenics","groupName":"Calisthenics","area":"Core","equipment":["Bodyweight"],"cue":"Lower back on the floor, shoulders and legs lifted, arms by the ears.","files":{"svg":"animations/svg/hollow-hold.svg","gif":"animations/gif/hollow-hold.gif","webp":"animations/webp/hollow-hold.webp"}},{"id":"burpees","name":"Burpees","group":"calisthenics","groupName":"Calisthenics","area":"Full body","equipment":["Bodyweight"],"cue":"Squat, hands down, jump the feet back to a plank, jump them in, stand and jump.","files":{"svg":"animations/svg/burpees.svg","gif":"animations/gif/burpees.gif","webp":"animations/webp/burpees.webp"}},{"id":"band-punches","name":"Band punches","group":"calisthenics","groupName":"Calisthenics","area":"Upper body","equipment":["Band"],"cue":"Band behind the back, punch straight out one arm at a time, the other hand guards the chin.","files":{"svg":"animations/svg/band-punches.svg","gif":"animations/gif/band-punches.gif","webp":"animations/webp/band-punches.webp"}},{"id":"sit-to-stand-band","name":"Sit-to-stand with band","group":"gentle","groupName":"Gentle strength","area":"Lower body","equipment":["Band","Chair"],"cue":"Band above the knees, push knees gently out, lean forward, stand up tall; sit back down slowly.","files":{"svg":"animations/svg/sit-to-stand-band.svg","gif":"animations/gif/sit-to-stand-band.gif","webp":"animations/webp/sit-to-stand-band.webp"}},{"id":"band-side-leg-raise","name":"Band side leg raise (chair)","group":"gentle","groupName":"Gentle strength","area":"Lower body","equipment":["Band","Chair"],"cue":"Hold the chair, stand tall, lift the leg out to the side against the band, lower slowly.","files":{"svg":"animations/svg/band-side-leg-raise.svg","gif":"animations/gif/band-side-leg-raise.gif","webp":"animations/webp/band-side-leg-raise.webp"}},{"id":"seated-band-pull-apart","name":"Seated band pull-apart","group":"gentle","groupName":"Gentle strength","area":"Upper body","equipment":["Band","Chair"],"cue":"Sit tall, arms straight at shoulder height, open the band wide, return slowly.","files":{"svg":"animations/svg/seated-band-pull-apart.svg","gif":"animations/gif/seated-band-pull-apart.gif","webp":"animations/webp/seated-band-pull-apart.webp"}},{"id":"seated-band-curl","name":"Seated band curl","group":"gentle","groupName":"Gentle strength","area":"Upper body","equipment":["Band","Chair"],"cue":"Band under the feet, elbows at the sides, curl up, lower slowly.","files":{"svg":"animations/svg/seated-band-curl.svg","gif":"animations/gif/seated-band-curl.gif","webp":"animations/webp/seated-band-curl.webp"}},{"id":"one-leg-balance","name":"One-leg balance (chair)","group":"gentle","groupName":"Gentle strength","area":"Lower body","equipment":["Chair"],"cue":"One hand on the chair, lift one foot a little, stand tall and steady, then switch.","files":{"svg":"animations/svg/one-leg-balance.svg","gif":"animations/gif/one-leg-balance.gif","webp":"animations/webp/one-leg-balance.webp"}},{"id":"seated-band-leg-press","name":"Seated band leg press","group":"gentle","groupName":"Gentle strength","area":"Lower body","equipment":["Band","Chair"],"cue":"Band around the foot, hands at the chest, press the leg out straight, bend back slowly.","files":{"svg":"animations/svg/seated-band-leg-press.svg","gif":"animations/gif/seated-band-leg-press.gif","webp":"animations/webp/seated-band-leg-press.webp"}},{"id":"seated-band-hamstring-curl","name":"Seated band hamstring curl","group":"gentle","groupName":"Gentle strength","area":"Lower body","equipment":["Band","Chair"],"cue":"Band tied in front around the ankle, pull the heel back under the chair, return slowly.","files":{"svg":"animations/svg/seated-band-hamstring-curl.svg","gif":"animations/gif/seated-band-hamstring-curl.gif","webp":"animations/webp/seated-band-hamstring-curl.webp"}},{"id":"seated-band-ankle-press","name":"Seated band ankle press","group":"gentle","groupName":"Gentle strength","area":"Lower body","equipment":["Band","Chair"],"cue":"Leg out, band around the ball of the foot, point the toes away like pressing a pedal, return.","files":{"svg":"animations/svg/seated-band-ankle-press.svg","gif":"animations/gif/seated-band-ankle-press.gif","webp":"animations/webp/seated-band-ankle-press.webp"}},{"id":"seated-knee-lifts","name":"Seated knee lifts","group":"gentle","groupName":"Gentle strength","area":"Core","equipment":["Chair"],"cue":"Sit tall, lift one knee, lower, then the other.","files":{"svg":"animations/svg/seated-knee-lifts.svg","gif":"animations/gif/seated-knee-lifts.gif","webp":"animations/webp/seated-knee-lifts.webp"}},{"id":"stairs-with-rail","name":"Stairs with a rail","group":"gentle","groupName":"Gentle strength","area":"Lower body","equipment":["Stairs"],"cue":"Hold the rail, step up with one foot, bring the other up, step down the same way.","files":{"svg":"animations/svg/stairs-with-rail.svg","gif":"animations/gif/stairs-with-rail.gif","webp":"animations/webp/stairs-with-rail.webp"}},{"id":"march-in-place","name":"March in place","group":"mobility","groupName":"Warm-up and cool-down","area":"Mobility","equipment":["Bodyweight"],"cue":"Lift the knees in turn, swing the opposite arm, stand tall.","files":{"svg":"animations/svg/march-in-place.svg","gif":"animations/gif/march-in-place.gif","webp":"animations/webp/march-in-place.webp"}},{"id":"arm-circles","name":"Arm circles","group":"mobility","groupName":"Warm-up and cool-down","area":"Mobility","equipment":["Bodyweight"],"cue":"Arms out at shoulder height, small smooth circles.","files":{"svg":"animations/svg/arm-circles.svg","gif":"animations/gif/arm-circles.gif","webp":"animations/webp/arm-circles.webp"}},{"id":"chair-twist","name":"Chair twist","group":"mobility","groupName":"Warm-up and cool-down","area":"Mobility","equipment":["Chair"],"cue":"Sit tall, one hand on the opposite knee, the other on the chair back, turn gently; switch sides.","files":{"svg":"animations/svg/chair-twist.svg","gif":"animations/gif/chair-twist.gif","webp":"animations/webp/chair-twist.webp"}},{"id":"seated-hamstring-stretch","name":"Seated hamstring stretch","group":"mobility","groupName":"Warm-up and cool-down","area":"Mobility","equipment":["Chair"],"cue":"At the chair edge, one leg straight with the heel down, lean forward from the hips with a long back.","files":{"svg":"animations/svg/seated-hamstring-stretch.svg","gif":"animations/gif/seated-hamstring-stretch.gif","webp":"animations/webp/seated-hamstring-stretch.webp"}},{"id":"ankle-circles","name":"Ankle circles","group":"mobility","groupName":"Warm-up and cool-down","area":"Mobility","equipment":["Chair"],"cue":"Seated, one leg out, draw slow circles with the toes.","files":{"svg":"animations/svg/ankle-circles.svg","gif":"animations/gif/ankle-circles.gif","webp":"animations/webp/ankle-circles.webp"}}]}</script>
+  <script src="assets/site.js" defer></script>
+</body>
+</html>

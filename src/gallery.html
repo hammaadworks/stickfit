@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>stickfit: free, modest exercise animations</title>
+  <meta name="description" content="{{COUNT}} free exercise animations of one yellow stick figure. Calisthenics, gentle chair and band workouts for 50+, warm-ups. Recolour, resize, link or download as SVG, GIF or WebP.">
+  <link rel="canonical" href="{{SITE}}/">
+  <meta property="og:title" content="stickfit: free, modest exercise animations">
+  <meta property="og:description" content="{{COUNT}} looping exercise animations. Free to use with credit. Recolour and resize from the link.">
+  <meta property="og:image" content="{{SITE}}/assets/og.png">
+  <meta property="og:url" content="{{SITE}}/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0e0f12">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <header class="wrap">
+    <div class="topbar">
+      <a class="brand" href="./"><span><b>stick</b>fit</span></a>
+      <nav>
+        <a href="#moves">Moves</a>
+        <a href="#programs">Sessions</a>
+        <a href="#use">Use them</a>
+        <a class="gh" href="{{REPO}}">GitHub</a>
+      </nav>
+    </div>
+    <div class="hero">
+      <div>
+        <h1>Exercise demos that are <em>easy on the eyes.</em></h1>
+        <p>{{COUNT}} looping animations of one plain yellow stick figure. No bodies, no clothes, no text. Recolour it, resize it, link it or download it. Free for any use with credit.</p>
+        <div class="actions">
+          <a class="btn primary" href="#moves">Browse the moves</a>
+          <a class="btn" href="stickfit-animations.zip" download>Download all ({{ZIP_MB}} MB)</a>
+          <a class="btn" href="{{REPO}}">Star on GitHub</a>
+        </div>
+      </div>
+      <figure class="stage">
+        <object id="hero" type="image/svg+xml" data="animations/svg/burpees.svg" aria-label="Burpees animation"></object>
+        <div class="swatches" role="group" aria-label="Try a colour">
+          <button class="swatch" style="--c:#ffd43b" data-c="ffd43b" aria-pressed="true" aria-label="Yellow"></button>
+          <button class="swatch" style="--c:#7ee0b5" data-c="7ee0b5" aria-pressed="false" aria-label="Mint"></button>
+          <button class="swatch" style="--c:#ff8f70" data-c="ff8f70" aria-pressed="false" aria-label="Coral"></button>
+          <button class="swatch" style="--c:#9db8ff" data-c="9db8ff" aria-pressed="false" aria-label="Sky"></button>
+          <button class="swatch" style="--c:#f5f2ea" data-c="f5f2ea" aria-pressed="false" aria-label="White"></button>
+        </div>
+        <figcaption>Any colour, straight from the link: <code>?color=7ee0b5</code></figcaption>
+      </figure>
+    </div>
+  </header>
+
+  <main>
+    <section class="moves wrap" id="moves" aria-labelledby="moves-h">
+      <h2 id="moves-h">The moves</h2>
+      <p class="lede">Pick one to see it large, change its colour, size and speed, then copy a link or download it.</p>
+      <div class="toolbar">
+        <input class="search" type="search" placeholder="Search moves" aria-label="Search moves" id="q">
+        <div class="chips" role="group" aria-label="Set">
+          <button class="chip" data-group="" aria-pressed="true">All</button>
+          <button class="chip" data-group="calisthenics" aria-pressed="false">Calisthenics</button>
+          <button class="chip" data-group="gentle" aria-pressed="false">Gentle 50+</button>
+          <button class="chip" data-group="mobility" aria-pressed="false">Warm-up</button>
+        </div>
+        <select class="chip" id="area" aria-label="Body area"><option value="">Any body area</option>{{AREA_OPTIONS}}</select>
+        <select class="chip" id="equip" aria-label="Equipment"><option value="">Any equipment</option>{{EQUIP_OPTIONS}}</select>
+        <span class="count" id="count" aria-live="polite">{{COUNT}} moves</span>
+      </div>
+      <div class="grid" id="grid">
+{{CARDS}}
+      </div>
+      <p class="empty" id="empty" hidden>No move matches. <a href="{{REPO}}/issues/new?title=Move%20request:%20">Ask for it</a>.</p>
+    </section>
+
+    <section class="programs" id="programs" aria-labelledby="programs-h">
+      <div class="wrap">
+        <h2 id="programs-h">Ready-made sessions</h2>
+        <p class="lede">The moves in a sensible order, from warm-up to finish.</p>
+        <div class="program-cols">
+{{PROGRAMS}}
+        </div>
+      </div>
+    </section>
+
+    <section class="use" id="use" aria-labelledby="use-h">
+      <div class="wrap">
+        <h2 id="use-h">Use them anywhere</h2>
+        <p class="lede">Apps, websites, notes, slides, printed class sheets. Free for personal and commercial use under CC BY 4.0: just credit stickfit.</p>
+        <div class="use-cols">
+          <div>
+            <h3>Drop in an image</h3>
+            <p>The SVG plays inside a plain image tag and stays sharp at any size.</p>
+            <pre>&lt;img src="{{SITE}}/animations/svg/push-up.svg"
+     alt="Push-up" width="200"&gt;</pre>
+          </div>
+          <div>
+            <h3>Change it from the link</h3>
+            <p>Open the SVG or the player with these options, or embed the player in an iframe.</p>
+            <table class="params">
+              <tr><td>color</td><td>figure colour, e.g. <code>ff6b6b</code></td></tr>
+              <tr><td>prop</td><td>band, chair and weights colour</td></tr>
+              <tr><td>bg</td><td><code>transparent</code>, <code>light</code> or a colour</td></tr>
+              <tr><td>size</td><td>width in pixels</td></tr>
+              <tr><td>speed</td><td><code>0.5</code> to <code>2</code></td></tr>
+              <tr><td>glow</td><td><code>0</code> turns off the focus glow</td></tr>
+            </table>
+          </div>
+          <div>
+            <h3>Give credit</h3>
+            <p>One line is enough, wherever you use them:</p>
+            <pre id="credit">Animations: stickfit by Hammaad
+{{SITE}} (CC BY 4.0)</pre>
+            <p style="margin-top:12px">Building an app? Every move, its tags and files are in <a href="exercises.json">exercises.json</a>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>Made by <a href="https://github.com/hammaadworks">Hammaad</a>. Code MIT, animations CC BY 4.0.</p>
+      <p><a href="{{REPO}}/issues/new?title=Move%20request:%20">Request a move</a> · <a href="mailto:{{EMAIL}}?subject=Custom%20stickfit%20animations">Custom animations for your app or class</a></p>
+    </div>
+  </footer>
+
+  <dialog id="detail" aria-labelledby="d-name">
+    <button class="close" id="d-close" aria-label="Close"><svg viewBox="0 0 16 16"><path d="M3 3l10 10M13 3L3 13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+    <div class="detail">
+      <div class="preview" id="d-preview"><object id="d-obj" type="image/svg+xml" aria-label=""></object></div>
+      <div class="panel">
+        <div>
+          <h2 id="d-name"></h2>
+          <p class="cue" id="d-cue"></p>
+        </div>
+        <div class="tags" id="d-tags"></div>
+        <fieldset>
+          <legend>Customise</legend>
+          <label for="c-color">Figure</label><div class="row"><input type="color" id="c-color" value="#ffd43b"><span id="c-color-v">#ffd43b</span></div>
+          <label for="c-prop">Props</label><div class="row"><input type="color" id="c-prop" value="#8ec5ff"><span id="c-prop-v">#8ec5ff</span></div>
+          <span>Background</span><div class="seg" id="c-bg" role="group" aria-label="Background">
+            <button data-bg="" aria-pressed="true">Dark</button><button data-bg="light" aria-pressed="false">Light</button><button data-bg="transparent" aria-pressed="false">None</button>
+          </div>
+          <label for="c-size">Size</label><div class="row"><input type="range" id="c-size" min="120" max="640" step="20" value="320"><span id="c-size-v">320 px</span></div>
+          <label for="c-speed">Speed</label><div class="row"><input type="range" id="c-speed" min="0.5" max="2" step="0.25" value="1"><span id="c-speed-v">1×</span></div>
+          <label for="c-glow">Focus glow</label><div class="row"><input type="checkbox" id="c-glow" checked></div>
+        </fieldset>
+        <div class="downloads">
+          <button class="btn primary" id="a-svg">Download SVG</button>
+          <a class="btn" id="a-gif" download>GIF</a>
+          <a class="btn" id="a-webp" download>WebP</a>
+          <button class="btn" id="a-link">Copy link</button>
+          <button class="btn" id="a-embed">Copy embed</button>
+        </div>
+        <p class="note">The SVG and links keep your colours. GIF and WebP come in the default colours.</p>
+      </div>
+    </div>
+  </dialog>
+  <div class="toast" id="toast" role="status"></div>
+
+  <script type="application/json" id="data">{{DATA}}</script>
+  <script src="assets/site.js" defer></script>
+</body>
+</html>

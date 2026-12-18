@@ -1,0 +1,12 @@
+{
+  "name": "stickfit",
+  "version": "0.1.0",
+  "description": "Modest yellow stick-figure exercise animations, generated from pose keyframes in code.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "node build.js",
+    "check": "node build.js --check"
+  },
+  "engines": { "node": ">=20" }
+}

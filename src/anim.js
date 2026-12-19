@@ -49,8 +49,9 @@ const FOCUS = {
   armA: ['shA', 'elbowA', 'handA'], armB: ['shB', 'elbowB', 'handB'],
   legA: ['hipA', 'kneeA', 'ankleA'], legB: ['hipB', 'kneeB', 'ankleB'], core: ['hip', 'neck'],
 };
-function glow(j, parts) {
-  return parts.flatMap((part) => {
+function glow(j, parts, copiedB) {
+  const hidden = (part) => (part === 'armB' && copiedB.arm) || (part === 'legB' && copiedB.leg);
+  return parts.filter((part) => !hidden(part)).flatMap((part) => {
     const js = FOCUS[part].map((k) => j[k]);
     return js.slice(1).map((p, i) => ({ k: 'cap', a: js[i], b: p, r: 4.2, col: 'Y', o: 0.22, soft: 2.2, fx: true }));
   });
@@ -75,7 +76,7 @@ export function framePrims(ex, u) {
   return [
     ...(ex.noGround ? [] : [GROUND, shadow(j)]),
     ...layer('back'),
-    ...(ex.focus ? glow(j, ex.focus) : []),
+    ...(ex.focus ? glow(j, ex.focus, p.copiedB) : []),
     ...(ex.trail ? trails(ex, u, ex.trail) : []),
     ...limbPrims(j, 'B', side ? 'Yd' : 'Y'),
     ...layer('mid'),

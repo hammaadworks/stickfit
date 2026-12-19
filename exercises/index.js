@@ -21,7 +21,7 @@ const META = {
   burpees: ['Full body'], 'band-punches': ['Upper body', 'Band'],
   'sit-to-stand-band': ['Lower body', 'Band', 'Chair'], 'band-side-leg-raise': ['Lower body', 'Band', 'Chair'],
   'seated-band-pull-apart': ['Upper body', 'Band', 'Chair'], 'seated-band-curl': ['Upper body', 'Band', 'Chair'],
-  'one-leg-balance': ['Lower body', 'Chair'], 'seated-band-leg-press': ['Lower body', 'Band', 'Chair'],
+  'one-leg-balance': ['Lower body', 'Chair'], 'chair-heel-raise': ['Lower body', 'Chair'], 'seated-band-leg-press': ['Lower body', 'Band', 'Chair'],
   'seated-band-hamstring-curl': ['Lower body', 'Band', 'Chair'], 'seated-band-ankle-press': ['Lower body', 'Band', 'Chair'],
   'seated-knee-lifts': ['Core', 'Chair'], 'stairs-with-rail': ['Lower body', 'Stairs'],
   'march-in-place': ['Mobility'], 'arm-circles': ['Mobility'], 'chair-twist': ['Mobility', 'Chair'],
@@ -37,10 +37,10 @@ export const PROGRAMS = [
       'mudgar-swing', 'fist-plank', 'hollow-hold', 'leg-raises', 'shoulder-taps', 'mountain-climbers', 'band-punches', 'burpees'],
   },
   {
-    id: 'gentle-session', name: 'Gentle strength, 50+', about: 'Chair and band. Warm up, legs, upper body, balance, stretch.',
-    moves: ['march-in-place', 'arm-circles', 'ankle-circles', 'sit-to-stand-band', 'band-side-leg-raise', 'seated-band-leg-press',
-      'seated-band-hamstring-curl', 'seated-band-ankle-press', 'seated-knee-lifts', 'seated-band-pull-apart', 'seated-band-curl',
-      'one-leg-balance', 'stairs-with-rail', 'chair-twist', 'seated-hamstring-stretch'],
+    id: 'gentle-session', name: 'Gentle strength, 50+', about: 'Chair and band. Warm up, standing legs and balance, seated strength, stretch.',
+    moves: ['march-in-place', 'arm-circles', 'ankle-circles', 'sit-to-stand-band', 'band-side-leg-raise', 'chair-heel-raise',
+      'one-leg-balance', 'stairs-with-rail', 'seated-band-pull-apart', 'seated-band-curl', 'seated-band-leg-press',
+      'seated-band-hamstring-curl', 'seated-band-ankle-press', 'seated-knee-lifts', 'chair-twist', 'seated-hamstring-stretch'],
   },
 ];
 

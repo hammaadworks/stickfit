@@ -53,6 +53,8 @@ export function normalize(pose) {
   const p = { t: 0, tilt: 0, sw: front ? 3 : 0, hw: front ? 2.5 : 0, ...pose };
   p.armA = fillLimb(p.armA ?? d.armA, false);
   p.legA = fillLimb(p.legA ?? d.legA, true);
+  // In side view a missing far limb copies the near one (both move together); remember that for the glow.
+  p.copiedB = { arm: !front && !pose.armB, leg: !front && !pose.legB };
   p.armB = fillLimb(p.armB ?? (front ? d.armB : p.armA), false);
   p.legB = fillLimb(p.legB ?? (front ? d.legB : p.legA), true);
   return p;

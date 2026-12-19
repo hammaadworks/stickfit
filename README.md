@@ -28,12 +28,12 @@ Most exercise demos are photos, videos or 3D models of real bodies. I wanted dem
 
 ## What's inside
 
-**35 looping animations**, each as an animated **SVG**, **GIF** and **WebP**:
+**36 looping animations**, each as an animated **SVG**, **GIF** and **WebP**:
 
 | Set | Moves |
 |---|---|
 | **Calisthenics** | band pull-apart, band face pull, kettlebell swing, mudgar swing, pull-up, bar hang, top hold, dumbbell press, dumbbell row, curls, goblet squat, glute bridge, push-up, shoulder taps, mountain climbers, leg raises, fist plank, hollow hold, burpees, band punches |
-| **Gentle strength, 50+** (chair and band) | sit-to-stand with band, band side leg raise, seated band pull-apart, seated band curl, one-leg balance, seated band leg press, seated band hamstring curl, seated band ankle press, seated knee lifts, stairs with a rail |
+| **Gentle strength, 50+** (chair and band) | sit-to-stand with band, band side leg raise, heel raises, seated band pull-apart, seated band curl, one-leg balance, seated band leg press, seated band hamstring curl, seated band ankle press, seated knee lifts, stairs with a rail |
 | **Warm-up and cool-down** | march in place, arm circles, chair twist, seated hamstring stretch, ankle circles |
 
 Plus two ready-made sessions in a sensible order, and [`exercises.json`](exercises.json) with every move's name, form cue, body area, equipment and file paths.

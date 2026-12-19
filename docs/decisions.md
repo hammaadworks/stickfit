@@ -11,6 +11,7 @@
 - **No "dead" in names:** the dead hang is the **bar hang**.
 - **Better looking without breaking modesty:** soft floor shadow, a glow on the working limbs, faint motion trails on fast hands and feet, a gradient background. Still one stick figure.
 - **The site sorts moves by body area**, filters by set, area and equipment, and has two ready-made sessions in workout order. Every move has a deep link (`#push-up`) so it can be shared.
+- **Gentle set: one more standing move, heel raises with the chair** (calves and ankles, for walking and fall prevention). The session now runs standing first (sit-to-stand, side leg raise, heel raises, balance, stairs), then seated (pull-aparts, curls, leg press, hamstring curl, ankle press, knee lifts), then the seated stretch, so my parents sit down once and stay down. In the heel raise the toe stays planted and the foot pivots on it.
 - **Darebee checked:** their material is CC BY-NC-ND (no changes, no commercial use), so I take nothing from it.
 - **Ways this pays back:** credit links (CC BY), GitHub stars, a "custom animations" email for apps, studios and classes, and `exercises.json` so developers build on it.
 

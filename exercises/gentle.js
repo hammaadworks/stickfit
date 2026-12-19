@@ -6,6 +6,8 @@ import { PULL_APART_IN, PULL_APART_OUT } from './calisthenics.js';
 const P = 'gentle';
 const W = 'mobility';
 const TAU = Math.PI * 2;
+const HEEL_TOE = [68, 107.5];
+const ease3 = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
 
 // Seated on a side-view chair (chairSide(28)), facing +x, right foot planted.
 const SEAT = { hip: [42, 88.5], t: 0, legB: { to: [62, AY] }, armA: { u: 25, l: 75 } };
@@ -95,6 +97,20 @@ export default [
     ],
     times: [0, 0.2, 0.8],
     props: () => chairSupportSide(79, 63),
+  },
+  {
+    id: 'chair-heel-raise', name: 'Heel raises (chair)', group: P, view: 'side', dur: 3.2, focus: ['legA', 'legB'],
+    cue: 'Hold the chair, rise slowly onto the toes, pause at the top, lower the heels with control.',
+    // The toe stays planted at TOE; the heel lifts by turning the foot about it, and the body rises with the ankle.
+    at: (u) => {
+      const k = ease3(u < 0.35 ? u / 0.35 : u < 0.55 ? 1 : u < 0.9 ? 1 - (u - 0.55) / 0.35 : 0);
+      const f = 90 - 60 * k;
+      const ankle = [HEEL_TOE[0] - 5 * Math.sin((f * Math.PI) / 180), HEEL_TOE[1] - 5 * Math.cos((f * Math.PI) / 180)];
+      return {
+        hip: [ankle[0] + 1, ankle[1] - 38.9], armA: { to: [79, 59.5], bend: 1 }, armB: { u: 4, l: 8 }, legA: { to: ankle, f },
+      };
+    },
+    props: () => chairSupportSide(79, 60),
   },
   {
     id: 'seated-band-leg-press', name: 'Seated band leg press', group: P, view: 'side', dur: 3.0, focus: ['legA'],

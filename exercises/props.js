@@ -42,13 +42,13 @@ export function mudgar(hand, ang, layer = 'front') {
 }
 
 // Chair seen from the side, facing +x, backrest at x0. Seat surface ~ y 91.
-export function chairSide(x0 = 28) {
+export function chairSide(x0 = 28, backTop = 60) {
   const y = 92.3;
   return [
     cap([x0, y], [x0 + 20, y], 1.3, 'Pd'),
     cap([x0 + 1, y], [x0 + 1, G], 1, 'Pd'),
     cap([x0 + 19, y], [x0 + 19, G], 1, 'Pd'),
-    cap([x0, y], [x0 - 2, 60], 1.2, 'Pd'),
+    cap([x0, y], [x0 - 2 * (y - backTop) / (y - 60), backTop], 1.2, 'Pd'),
   ];
 }
 

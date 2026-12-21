@@ -50,7 +50,7 @@ const fillLimb = (s, isLeg) => {
 export function normalize(pose) {
   const front = pose.view === 'front';
   const d = front ? FRONT_DEFAULTS : SIDE_DEFAULTS;
-  const p = { t: 0, tilt: 0, sw: front ? 3 : 0, hw: front ? 2.5 : 0, ...pose };
+  const p = { t: 0, tilt: 0, chin: 0, sw: front ? 3 : 0, hw: front ? 2.5 : 0, ...pose };
   p.armA = fillLimb(p.armA ?? d.armA, false);
   p.legA = fillLimb(p.legA ?? d.legA, true);
   // In side view a missing far limb copies the near one (both move together); remember that for the glow.
@@ -65,8 +65,10 @@ export function solve(p) {
   const hip = p.hip;
   const neck = add(hip, mul([Math.sin(rad(p.t)), -Math.cos(rad(p.t))], B.torso));
   const ha = p.headAbs ?? p.t + p.tilt;
-  const head = add(neck, mul([Math.sin(rad(ha)), -Math.cos(rad(ha))], B.neck + B.head));
   const perp = [Math.cos(rad(p.t)), Math.sin(rad(p.t))];
+  // chin (side view only): a chin tuck, the head drawn straight back along the torso normal (and a touch down), not tilted
+  const head = add(add(neck, mul([Math.sin(rad(ha)), -Math.cos(rad(ha))], B.neck + B.head)),
+    p.view === 'front' ? [0, 0] : add(mul(perp, -p.chin), mul([Math.sin(rad(p.t)), -Math.cos(rad(p.t))], -0.3 * p.chin)));
   const shA = add(neck, mul(perp, p.sw)), shB = add(neck, mul(perp, -p.sw));
   const hipA = add(hip, mul(perp, p.hw)), hipB = add(hip, mul(perp, -p.hw));
   const [elbowA, handA] = limb(shA, p.armA, B.upper, B.fore);

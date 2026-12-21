@@ -12,6 +12,11 @@ const ease3 = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2)
 // Seated on a side-view chair (chairSide(28)), facing +x, right foot planted.
 const SEAT = { hip: [42, 88.5], t: 0, legB: { to: [62, AY] }, armA: { u: 25, l: 75 } };
 const RESTING_ARMS = { armA: { u: 25, l: 75 }, armB: { u: 25, l: 75 } };
+// Seated back extension: sitting back against the chair, arms crossed on the chest; t = torso lean, tilt = head.
+// Arms folded: the upper arm hangs beside the trunk (su 0.7: tucked in, elbow at chest height), the forearm crosses the chest toward the viewer (foreshortened,
+// sl 0.5); limb angles are absolute and the trunk's down direction is -t, so both turn with the trunk.
+const BACK_HIP = [39.5, 88.5];
+const backExt = (t, tilt) => ({ hip: BACK_HIP, t, tilt, legA: { to: [64, AY] }, armA: { u: 12 - t, su: 0.7, l: 100 - t, sl: 0.5 } });
 // Seated, seen from the front, on chairFront(60).
 const FRONT_SEAT = {
   hip: [60, 84],
@@ -75,6 +80,30 @@ export default [
     ],
     times: [0, 0.4, 0.55],
     props: (j) => [...chairFront(60), band(j.handA, j.handB)],
+  },
+  {
+    id: 'seated-chin-tuck', name: 'Seated chin tuck', group: P, view: 'side', dur: 8.0, focus: ['head'], trail: ['head'],
+    cue: 'Sit tall, eyes level, slide the chin straight back (a double chin), hold 5 seconds, relax.',
+    // From a head poked forward (tilt) to the head drawn back over the spine (chin), held.
+    keys: [
+      { ...SEAT, ...RESTING_ARMS, legA: { to: [62, AY] }, tilt: 34, chin: 0 },
+      { ...SEAT, ...RESTING_ARMS, legA: { to: [62, AY] }, tilt: 0, chin: 2.2 },
+      { ...SEAT, ...RESTING_ARMS, legA: { to: [62, AY] }, tilt: 0, chin: 2.2 },
+    ],
+    times: [0, 0.18, 0.8], // the hold lasts 5 s, as the cue says
+    props: () => chairSide(28),
+  },
+  {
+    id: 'seated-back-extension', name: 'Seated back extension', group: P, view: 'side', dur: 6.0, focus: ['core', 'head'],
+    cue: 'Sit back in a firm chair, arms crossed on the chest, gently lean the upper back over the chair top and look a little up; hold 3 seconds, sit tall again.',
+    keys: [
+      backExt(6, 4),
+      backExt(-20, -4),
+      backExt(-20, -4),
+    ],
+    times: [0, 0.25, 0.75], // the hold lasts 3 s, as the cue says
+    // a low chair back, so the upper back leans over its top
+    props: () => chairSide(31, 73),
   },
   {
     id: 'seated-band-curl', name: 'Seated band curl', group: P, view: 'side', dur: 2.8, focus: ['armA'],

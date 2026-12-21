@@ -24,9 +24,11 @@
 - **Far-side limbs a darker yellow** in side view: still one colour family, but the figure reads when legs cross.
 - **Output folder is `animations/`**, not `dist/`: the files are the product and must be tracked, and my global gitignore ignores `dist/`.
 - **The gentle set is seated or chair-supported wherever possible** (pull-apart and curls seated; balance, side leg raise and stairs with a hand on chair or rail).
+- **Posture pair for parents (2026-12-21): seated chin tuck + seated back extension**, after the pull-apart in the gentle session. The chin tuck needed a new pose field, `chin` (the head drawn straight back over the spine, a touch down, not tilted); it starts from a head poked forward so the change reads at small sizes, with a glow and trail on the head. The back extension uses a low chair back (`chairSide(x0, backTop)`) so the upper back visibly leans over its top; the head stays nearly in line (safer for older necks).
 
 ## Known compromises
 
+- The torso is one straight bone, so the seated back extension shows a lean back over the chair top, not a curve through the upper spine; the cue says "upper back".
 - Front views flatten depth: band pull-aparts draw the hands slightly low when they reach forward so the band stays visible; the chair twist is shown by hand placement (one hand on the chair side, one on the opposite thigh) since rotation cannot be seen head-on.
 - Side views hide the far arm behind the near one when both move together.
 - Mountain climbers and burpees pass through a brief mid-switch frame where both legs are bent; in motion it reads as the switch.

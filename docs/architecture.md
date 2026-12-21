@@ -23,6 +23,9 @@ site            index.html + assets/site.{css,js}: filters, detail view, customi
 - World: 120 × 120, y down, floor at y = 110. Side view faces +x.
 - Bones: torso 30, neck 3.5, head radius 6.5, upper arm 15, forearm 14, thigh 20, shin 19, foot 5.
 - A pose: `hip` position, torso angle `t` (0 upright, +90 face down, −90 on the back), head tilt (or `headAbs`), and four limbs `armA`, `armB`, `legA`, `legB`.
+- `chin` (side view only): a chin tuck, the head translated back along the torso normal and a touch down, without tilting it; 0 = neutral.
+- Focus parts for the glow: `armA`, `armB`, `legA`, `legB`, `core` (hip to neck), `head` (neck to head).
+- `chairSide(x0, backTop = 60)`: side-view chair; a lower `backTop` gives a low back to lean over (seated back extension).
 - Limb by angles `{ u, l, su, sl }`: absolute angles of the two bones (0 down, 90 forward, 180 up) and optional length scales. A negative scale is a bone pointing away from or toward the viewer (foreshortening), used for pull-aparts and face pulls.
 - Limb by target `{ to: [x, y], bend: ±1 }`: two-bone IK; keeps feet planted and hands on floor, bar, rail or chair. For a limb pointing down, bend −1 puts the joint forward (knees), +1 back (elbows).
 - Side view: A limbs are near (bright), B limbs far (darker yellow); B copies A unless given. Front view (`view: 'front'`): A is screen-right, shoulders and hips get a small width (`sw`, `hw`).

@@ -47,7 +47,7 @@ function shadow(j) {
 // A soft glow behind the limbs doing the work, so the eye goes to them.
 const FOCUS = {
   armA: ['shA', 'elbowA', 'handA'], armB: ['shB', 'elbowB', 'handB'],
-  legA: ['hipA', 'kneeA', 'ankleA'], legB: ['hipB', 'kneeB', 'ankleB'], core: ['hip', 'neck'],
+  legA: ['hipA', 'kneeA', 'ankleA'], legB: ['hipB', 'kneeB', 'ankleB'], core: ['hip', 'neck'], head: ['neck', 'head'],
 };
 function glow(j, parts, copiedB) {
   const hidden = (part) => (part === 'armB' && copiedB.arm) || (part === 'legB' && copiedB.leg);

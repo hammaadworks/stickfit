@@ -75,6 +75,8 @@
         "one-leg-balance",
         "stairs-with-rail",
         "seated-band-pull-apart",
+        "seated-chin-tuck",
+        "seated-back-extension",
         "seated-band-curl",
         "seated-band-leg-press",
         "seated-band-hamstring-curl",
@@ -455,6 +457,38 @@
         "svg": "animations/svg/seated-band-pull-apart.svg",
         "gif": "animations/gif/seated-band-pull-apart.gif",
         "webp": "animations/webp/seated-band-pull-apart.webp"
+      }
+    },
+    {
+      "id": "seated-chin-tuck",
+      "name": "Seated chin tuck",
+      "group": "gentle",
+      "groupName": "Gentle strength",
+      "area": "Upper body",
+      "equipment": [
+        "Chair"
+      ],
+      "cue": "Sit tall, eyes level, slide the chin straight back (a double chin), hold 5 seconds, relax.",
+      "files": {
+        "svg": "animations/svg/seated-chin-tuck.svg",
+        "gif": "animations/gif/seated-chin-tuck.gif",
+        "webp": "animations/webp/seated-chin-tuck.webp"
+      }
+    },
+    {
+      "id": "seated-back-extension",
+      "name": "Seated back extension",
+      "group": "gentle",
+      "groupName": "Gentle strength",
+      "area": "Upper body",
+      "equipment": [
+        "Chair"
+      ],
+      "cue": "Sit back in a firm chair, arms crossed on the chest, gently lean the upper back over the chair top and look a little up; hold 3 seconds, sit tall again.",
+      "files": {
+        "svg": "animations/svg/seated-back-extension.svg",
+        "gif": "animations/gif/seated-back-extension.gif",
+        "webp": "animations/webp/seated-back-extension.webp"
       }
     },
     {
